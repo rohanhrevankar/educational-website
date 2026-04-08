@@ -5,24 +5,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Educational Website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <img src="../assets/Education-logo-design-Graphics-5213937-1.jpg" style="float: right;" height="200px" width="200px"
-        alt="Educational Logo">
     <header>
+        <img src="../assets/Education-logo-design-Graphics-5213937-1.jpg" class="logo" alt="Educational Logo">
         <h1>Educational Website</h1>
         <nav>
-            <a href="#home">Home</a>
-            <a href="#topics">Topics</a>
-            <a href="#tutorials">Tutorials</a>
+            <a href="./index.html">Home Page</a>
+            <a href="./home.html">About</a>
+            <a href="./topic.html">Topics</a>
+            <a href="./tutorials.html">Tutorials</a>
             <a href="#form">Form</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
-    <hr>
 
-    <section id="home">
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Welcome to Our Educational Website</h1>
+                <h2>Grow Your Skills</h2>
+                <p>This website is designed to provide comprehensive educational resources and tutorials on web development. Whether
+                    you're a beginner looking to learn the basics or an experienced developer seeking advanced techniques, our
+                    platform offers a wide range of topics and tutorials to help you enhance your skills and knowledge in the
+                    field of web development.</p>
+            </div>
+            <img src="../assets/istockphoto-1370433251-612x612.jpg" alt="Educational Image" class="hero-image">
+        </section>
+
+    <!-- <section id="home">
         <h2>Home</h2>
         <h3>Welcome to our educational website!</h3>
         <p>This course goes beyond the basics to help you create interactive layouts and style your web pages using
@@ -34,9 +47,9 @@
             on real-world projects, you will strengthen your portfolio, improve your problem- <br>solving skills, and gain
             the confidence to develop fully functional, professional-quality websites from scratch.</p>
     </section>
-    <hr>
+    <hr> -->
 
-    <section id="topics">
+    <!-- <section id="topics">
         <h2>Topics Covered</h2>
         <ol>
             <li>HTML</li>
@@ -71,9 +84,9 @@
             <li>Think of JavaScript as the brain of a website.</li>
         </ul>
     </section>
-    <hr>
+    <hr> -->
 
-    <section id="tutorials">
+    <!-- <section id="tutorials">
         <h2>Image and Tutorials</h2>
         <h3>Image</h3>
         <img src="../assets/I Will Write Javascript, Html, Css, Php, Jquery Code For You.jpg" height="300px"
@@ -92,25 +105,27 @@
 
         <iframe width="400" height="250" src="https://www.youtube.com/embed/o1IaduQICO0" title="HTML Tutorial"
             frameborder="0" style="float: center;" allowfullscreen>
+
+        <iframe src="" frameborder="0"></iframe>
         </iframe>
     </section>
-    <hr>
+    <hr> -->
 
-    <section id="form">
-        <center>
-            <h2>Register for Course</h2>
+    <section id="form" class="form-section">
+        <div class="form-card">
+            <h2>Register for Courses</h2>
             <form>
                 <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required><br><br>
+                <input type="text" id="name" name="name" required>
 
                 <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required><br><br>
+                <input type="email" id="email" name="email" required>
 
                 <label for="phone">Phone Number:</label>
-                <input type="tel" id="phone" name="phone" required><br><br>
+                <input type="tel" id="phone" name="phone" required>
 
                 <label for="password">Password:</label>
-                <input type="password" id="password" name="password" required><br><br>
+                <input type="password" id="password" name="password" required>
 
                 <label for="course">Course:</label>
                 <select id="course" name="course" required>
@@ -118,13 +133,12 @@
                     <option value="html">HTML</option>
                     <option value="css">CSS</option>
                     <option value="javascript">JavaScript</option>
-                </select><br><br>
+                </select>
 
                 <input type="submit" value="submit">
             </form>
-        </center>
+        </div>
     </section>
-    <hr>
 
     <section id="contact">
         <h2>Contact</h2>
@@ -132,9 +146,7 @@
         <p>Email: info@educationalwebsite.com</p>
         <p>Phone: +91 0000000000</p>
     </section>
-
-
-    <hr>
+    </main>
 
     <footer>
         <p>&copy; 2026 Educational Website.</p>

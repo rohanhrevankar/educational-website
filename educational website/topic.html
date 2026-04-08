@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topics | Educational Website</title>
+    <script>
+        document.documentElement.classList.add('js');
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="topic-page">
+    <header>
+        <img src="../assets/Education-logo-design-Graphics-5213937-1.jpg" class="logo" alt="Educational Logo">
+        <h1>Educational Website</h1>
+        <nav>
+            <a href="./index.html">Home Page</a>
+            <a href="./home.html">About</a>
+            <a href="./topic.html">Topics</a>
+            <a href="./tutorials.html">Tutorials</a>
+            <a href="./index.html#form">Form</a>
+            <a href="./index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section id="topics" class="page-card">
+            <h2 class="reveal-slide" data-slide="left">Topics Covered</h2>
+            <p class="reveal-slide" data-slide="right" data-delay="1">These are the three core technologies that power most modern websites and beginner web projects.</p>
+
+            <div class="topic-grid">
+                <article class="list-card topic-item reveal-slide" data-slide="left" data-delay="1">
+                    <img src="../assets/HTML5_logo_and_wordmark.svg.png" alt="HTML5 Logo" class="topic-icon">
+                    <h3>1. HTML</h3>
+                    <p>HTML is the structure of a webpage.</p>
+                    <ul>
+                        <li>It defines the layout and content such as headings, paragraphs, images, links, and forms.</li>
+                        <li>HTML5 is the latest version and adds useful semantic elements for modern development.</li>
+                        <li>Think of HTML as the skeleton of a website.</li>
+                    </ul>
+                </article>
+
+                <article class="list-card topic-item reveal-slide" data-slide="up" data-delay="2">
+                    <img src="../assets/919826.png" alt="CSS3 Logo" class="topic-icon">
+                    <h3>2. CSS</h3>
+                    <p>CSS is used to style and lay out web pages.</p>
+                    <ul>
+                        <li>It controls colors, spacing, fonts, and the overall visual presentation of content.</li>
+                        <li>CSS3 adds transitions, animations, gradients, and responsive design tools.</li>
+                        <li>Think of CSS as the clothing and appearance of a website.</li>
+                    </ul>
+                </article>
+
+                <article class="list-card topic-item reveal-slide" data-slide="right" data-delay="3">
+                    <img src="../assets/JavaScript-Logo.png" alt="JavaScript Logo" class="topic-icon">
+                    <h3>3. JavaScript</h3>
+                    <p>JavaScript is used to make web pages interactive.</p>
+                    <ul>
+                        <li>It enables dynamic content and user actions like clicks, sliders, and popups.</li>
+                        <li>JavaScript can update HTML and CSS to create engaging experiences.</li>
+                        <li>Think of JavaScript as the brain of a website.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Educational Website.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const animatedItems = document.querySelectorAll('.reveal-slide');
+
+            if (!('IntersectionObserver' in window)) {
+                animatedItems.forEach(function (item) {
+                    item.classList.add('is-visible');
+                });
+                return;
+            }
+
+            const revealObserver = new IntersectionObserver(function (entries, observer) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) {
+                        return;
+                    }
+
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                });
+            }, {
+                threshold: 0.2,
+                rootMargin: '0px 0px -10% 0px'
+            });
+
+            animatedItems.forEach(function (item) {
+                revealObserver.observe(item);
+            });
+        });
+    </script>
+</body>
+
+</html>
